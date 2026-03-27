@@ -1,0 +1,547 @@
+{
+  "easy": [
+    {
+      "title": "Two Sum",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/two-sum/",
+      "id": 1,
+      "timeLimit": 15
+    },
+    {
+      "title": "Palindrome Number",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/palindrome-number/",
+      "id": 2,
+      "timeLimit": 15
+    },
+    {
+      "title": "Valid Parentheses",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/valid-parentheses/",
+      "id": 3,
+      "timeLimit": 15
+    },
+    {
+      "title": "Merge Two Sorted Lists",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "id": 4,
+      "timeLimit": 15
+    },
+    {
+      "title": "Roman to Integer",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/roman-to-integer/",
+      "id": 5,
+      "timeLimit": 15
+    },
+    {
+      "title": "Longest Common Prefix",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/longest-common-prefix/",
+      "id": 6,
+      "timeLimit": 15
+    },
+    {
+      "title": "Solve Me First",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/solve-me-first/problem",
+      "id": 7,
+      "timeLimit": 15
+    },
+    {
+      "title": "Simple Array Sum",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/simple-array-sum/problem",
+      "id": 8,
+      "timeLimit": 15
+    },
+    {
+      "title": "Staircase",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/staircase/problem",
+      "id": 9,
+      "timeLimit": 15
+    },
+    {
+      "title": "Plus Minus",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/plus-minus/problem",
+      "id": 10,
+      "timeLimit": 15
+    },
+    {
+      "title": "Diagonal Difference",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/diagonal-difference/problem",
+      "id": 11,
+      "timeLimit": 15
+    },
+    {
+      "title": "Mini-Max Sum",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/mini-max-sum/problem",
+      "id": 12,
+      "timeLimit": 15
+    },
+    {
+      "title": "Watermelon",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/4/A",
+      "id": 13,
+      "timeLimit": 15
+    },
+    {
+      "title": "Way Too Long Words",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/71/A",
+      "id": 14,
+      "timeLimit": 15
+    },
+    {
+      "title": "Beautiful Matrix",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/263/A",
+      "id": 15,
+      "timeLimit": 15
+    },
+    {
+      "title": "Petya and Strings",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/112/A",
+      "id": 16,
+      "timeLimit": 15
+    },
+    {
+      "title": "Helpful Maths",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/339/A",
+      "id": 17,
+      "timeLimit": 15
+    },
+    {
+      "title": "Bit++",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/282/A",
+      "id": 18,
+      "timeLimit": 15
+    },
+    {
+      "title": "Good Turn",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/GDTURN",
+      "id": 19,
+      "timeLimit": 15
+    },
+    {
+      "title": "ATM",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/HS08TEST",
+      "id": 20,
+      "timeLimit": 15
+    },
+    {
+      "title": "Enormous Input Test",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/INTEST",
+      "id": 21,
+      "timeLimit": 15
+    },
+    {
+      "title": "Add Two Numbers (Solo)",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/FLOW001",
+      "id": 22,
+      "timeLimit": 15
+    },
+    {
+      "title": "Small factorials",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/FCTRL2",
+      "id": 23,
+      "timeLimit": 15
+    },
+    {
+      "title": "Finding Square Roots",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/FSQRT",
+      "id": 24,
+      "timeLimit": 15
+    },
+    {
+      "title": "ABC086A - Product",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc086/tasks/abc086_a",
+      "id": 25,
+      "timeLimit": 15
+    },
+    {
+      "title": "ABC081A - Placing Marbles",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc081/tasks/abc081_a",
+      "id": 26,
+      "timeLimit": 15
+    },
+    {
+      "title": "ABC081B - Shift only",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc081/tasks/abc081_b",
+      "id": 27,
+      "timeLimit": 15
+    },
+    {
+      "title": "ABC087B - Coins",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc087/tasks/abc087_b",
+      "id": 28,
+      "timeLimit": 15
+    },
+    {
+      "title": "ABC083B - Some Sums",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc083/tasks/abc083_b",
+      "id": 29,
+      "timeLimit": 15
+    },
+    {
+      "title": "ABC088B - Card Game for Two",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc088/tasks/abc088_b",
+      "id": 30,
+      "timeLimit": 15
+    }
+  ],
+  "medium": [
+    {
+      "title": "Add Two Numbers",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/add-two-numbers/",
+      "id": 101,
+      "timeLimit": 30
+    },
+    {
+      "title": "Longest Substring Without Repeating Characters",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "id": 102,
+      "timeLimit": 30
+    },
+    {
+      "title": "Longest Palindromic Substring",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "id": 103,
+      "timeLimit": 30
+    },
+    {
+      "title": "3Sum",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/3sum/",
+      "id": 104,
+      "timeLimit": 30
+    },
+    {
+      "title": "Container With Most Water",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/container-with-most-water/",
+      "id": 105,
+      "timeLimit": 30
+    },
+    {
+      "title": "Climbing the Leaderboard",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/climbing-the-leaderboard/problem",
+      "id": 106,
+      "timeLimit": 30
+    },
+    {
+      "title": "The Grid Search",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/the-grid-search/problem",
+      "id": 107,
+      "timeLimit": 30
+    },
+    {
+      "title": "Non-Divisible Subset",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/non-divisible-subset/problem",
+      "id": 108,
+      "timeLimit": 30
+    },
+    {
+      "title": "Extra Long Factorials",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/extra-long-factorials/problem",
+      "id": 109,
+      "timeLimit": 30
+    },
+    {
+      "title": "Queen's Attack II",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/queens-attack-2/problem",
+      "id": 110,
+      "timeLimit": 30
+    },
+    {
+      "title": "Taxi",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/158/B",
+      "id": 111,
+      "timeLimit": 30
+    },
+    {
+      "title": "Given Length and Sum of Digits...",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/489/C",
+      "id": 112,
+      "timeLimit": 30
+    },
+    {
+      "title": "Boredom",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/455/A",
+      "id": 113,
+      "timeLimit": 30
+    },
+    {
+      "title": "Ilya and Queries",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/313/B",
+      "id": 114,
+      "timeLimit": 30
+    },
+    {
+      "title": "Vanya and Lanterns",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/492/B",
+      "id": 115,
+      "timeLimit": 30
+    },
+    {
+      "title": "Easy Pronunciation",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/EZPZ",
+      "id": 116,
+      "timeLimit": 30
+    },
+    {
+      "title": "ATM Machine",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/ATM2",
+      "id": 117,
+      "timeLimit": 30
+    },
+    {
+      "title": "Chef and Dolls",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/FRGTNLNG",
+      "id": 118,
+      "timeLimit": 30
+    },
+    {
+      "title": "Cops and the Thief Devu",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/COPS",
+      "id": 119,
+      "timeLimit": 30
+    },
+    {
+      "title": "Chef and Tables",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/CHFTABLES",
+      "id": 120,
+      "timeLimit": 30
+    },
+    {
+      "title": "ABC085B - Kagami Mochi",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc085/tasks/abc085_b",
+      "id": 121,
+      "timeLimit": 30
+    },
+    {
+      "title": "ABC085C - Otoshidama",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc085/tasks/abc085_c",
+      "id": 122,
+      "timeLimit": 30
+    },
+    {
+      "title": "ABC117C - Streamline",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc117/tasks/abc117_c",
+      "id": 123,
+      "timeLimit": 30
+    },
+    {
+      "title": "ABC126D - Even Relation",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc126/tasks/abc126_d",
+      "id": 124,
+      "timeLimit": 30
+    }
+  ],
+  "hard": [
+    {
+      "title": "Median of Two Sorted Arrays",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+      "id": 201,
+      "timeLimit": 45
+    },
+    {
+      "title": "Merge k Sorted Lists",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "id": 202,
+      "timeLimit": 45
+    },
+    {
+      "title": "Regular Expression Matching",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/regular-expression-matching/",
+      "id": 203,
+      "timeLimit": 45
+    },
+    {
+      "title": "Trapping Rain Water",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/trapping-rain-water/",
+      "id": 204,
+      "timeLimit": 45
+    },
+    {
+      "title": "LRU Cache",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/lru-cache/",
+      "id": 205,
+      "timeLimit": 45
+    },
+    {
+      "title": "Array Manipulation",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/crush/problem",
+      "id": 206,
+      "timeLimit": 45
+    },
+    {
+      "title": "Matrix Layer Rotation",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/matrix-rotation-algo/problem",
+      "id": 207,
+      "timeLimit": 45
+    },
+    {
+      "title": "Bigger is Greater",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/bigger-is-greater/problem",
+      "id": 208,
+      "timeLimit": 45
+    },
+    {
+      "title": "The Time in Words",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/the-time-in-words/problem",
+      "id": 209,
+      "timeLimit": 45
+    },
+    {
+      "title": "Sherlock and the Valid String",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/sherlock-and-valid-string/problem",
+      "id": 210,
+      "timeLimit": 45
+    },
+    {
+      "title": "Given Length and Sum of Digits... (Hard)",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/489/C",
+      "id": 211,
+      "timeLimit": 45
+    },
+    {
+      "title": "Xenia and Bit Operations",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/339/D",
+      "id": 212,
+      "timeLimit": 45
+    },
+    {
+      "title": "Maximum Subarray Sum",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/282/E",
+      "id": 213,
+      "timeLimit": 45
+    },
+    {
+      "title": "Gargari and Bishops",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/463/C",
+      "id": 214,
+      "timeLimit": 45
+    },
+    {
+      "title": "Laptops",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/456/A",
+      "id": 215,
+      "timeLimit": 45
+    },
+    {
+      "title": "Chef and Digits",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/CHDIGTS",
+      "id": 216,
+      "timeLimit": 45
+    },
+    {
+      "title": "Snake Procession",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/SNAKPROC",
+      "id": 217,
+      "timeLimit": 45
+    },
+    {
+      "title": "Valid Stack Operations",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/VALIDSTK",
+      "id": 218,
+      "timeLimit": 45
+    },
+    {
+      "title": "Maximum Score",
+      "platform": "CodeChef",
+      "url": "https://www.codechef.com/problems/MAXSC",
+      "id": 219,
+      "timeLimit": 45
+    },
+    {
+      "title": "ABC049C - Daydream",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc049/tasks/arc065_a",
+      "id": 220,
+      "timeLimit": 45
+    },
+    {
+      "title": "ABC086C - Traveling",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc086/tasks/arc089_a",
+      "id": 221,
+      "timeLimit": 45
+    },
+    {
+      "title": "ABC125D - Flipping Signs",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc125/tasks/abc125_d",
+      "id": 222,
+      "timeLimit": 45
+    },
+    {
+      "title": "ABC126E - 1 or 2",
+      "platform": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc126/tasks/abc126_e",
+      "id": 223,
+      "timeLimit": 45
+    }
+  ]
+}
