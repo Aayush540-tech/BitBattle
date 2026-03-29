@@ -37,6 +37,14 @@ class ProblemService {
             this.fetchAtCoder()
         ]);
         console.log(`Dynamic refresh complete. Total problems: ${this.totalCount()}`);
+
+        // Schedule next update in 24 hours
+        if (!this.updateInterval) {
+            this.updateInterval = setInterval(() => {
+                this.refreshDynamicProblems();
+            }, 24 * 60 * 60 * 1000);
+            console.log("Background problem updates scheduled for every 24 hours.");
+        }
     }
 
     async fetchCodeforces() {
@@ -46,18 +54,23 @@ class ProblemService {
             if (data.status === 'OK') {
                 const cfProblems = data.result.problems;
                 cfProblems.forEach(p => {
-                    const rating = p.rating || 1200;
-                    let difficulty = 'medium';
-                    if (rating <= 1100) difficulty = 'easy';
-                    else if (rating >= 1900) difficulty = 'hard';
+                    const rating = p.rating;
+                    if (!rating) return;
 
-                    this.problems[difficulty].push({
-                        title: `${p.index}. ${p.name}`,
-                        platform: 'Codeforces',
-                        url: `https://codeforces.com/problemset/problem/${p.contestId}/${p.index}`,
-                        id: `cf-${p.contestId}-${p.index}`,
-                        timeLimit: difficulty === 'easy' ? 15 : (difficulty === 'medium' ? 30 : 45)
-                    });
+                    let difficulty = null;
+                    if (rating >= 1000 && rating <= 1200) difficulty = 'easy';
+                    else if (rating >= 1300 && rating <= 1500) difficulty = 'medium';
+                    else if (rating > 1500 && rating <= 1700) difficulty = 'hard';
+
+                    if (difficulty) {
+                        this.problems[difficulty].push({
+                            title: `${p.index}. ${p.name}`,
+                            platform: 'Codeforces',
+                            url: `https://codeforces.com/problemset/problem/${p.contestId}/${p.index}`,
+                            id: `cf-${p.contestId}-${p.index}`,
+                            timeLimit: difficulty === 'easy' ? 15 : (difficulty === 'medium' ? 30 : 45)
+                        });
+                    }
                 });
                 console.log(`Integrated ${cfProblems.length} problems from Codeforces.`);
             }
